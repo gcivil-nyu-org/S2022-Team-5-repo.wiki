@@ -1,5 +1,6 @@
 # High Level Context Analysis Diagram
-![High-Level Context Diagram](https://user-images.githubusercontent.com/63010614/153690614-8097de5a-59a0-419b-b805-e3722c4a5f25.png)
+![High-Level Context Diagram](https://user-images.githubusercontent.com/70861070/153706664-ffa689f6-3950-42a2-b558-0f3a71712761.png)
+
 # User Personas
 ## Property Owners
 Property owners will be able to list properties and add tags to reach a wider audience. If property owners notice negative reviews about some property they sold or about themselves, then they can respond to those public reviews for clarification and perhaps improve their services. Knowing how expensive NYC is as well, we will also provide property owners with information about competitive listings in the area so that they can make more informed decisions on how to list their properties. Lastly, since one of our main goals is to make communication between buyers and sellers much easier, we allow property owners to also directly message any other user on the platform.
@@ -15,12 +16,18 @@ Administrators will also moderate and maintain user reviews and comments to make
 ## Database
 The database is the backbone of our application. It will handle the HouseMe bootstrapping, managing user and business accounts, allowing all users to search and access information, and provide the administrators with the ability to moderate the platform and track verified and unverified users and listings.
 
-## Epics
+# Epics
 ## Create and Manage Property Listings (Property Owners)
-
+Property owners can provide details about the properties, e.g., image(s), description, features, and available hours for tours. Property owners will have to register as a seller when signing up to be able to use this feature.
+* As a property owner, I want to be able to give the most details I can to reach a wider audience.
+* As a property owner, I want potential buyers to know what days and times I am available.
+* As a property owner, I want to be able to easily manage the property listing pages I put up.
 
 ## Respond to User Reviews (Property Owners)
-
+Users can leave reviews for property owners and/or their property listings. Allowing sellers to respond to complaints is just as important to clear any doubts or misunderstandings. Property owners can directly reply to review comments written by buyers on their property listing and business pages.
+* As a property owner, I want to be able to maintain an excellent relationship with the public.
+* As a property owner, I want to be able to see what I did wrong in the last interaction so that I can improve.
+* As a property owner, I want to know whether most people I've done business with were satisfied, or if I need to adjust my operations.
 
 ## Account Registration and Management (Property Owners and Buyers)
 
@@ -28,19 +35,34 @@ The database is the backbone of our application. It will handle the HouseMe boot
 ## Message Other Users (Property Owners and Buyers)
 
 
+## Search Properties and Property Owners (Property Owners and Buyers)
+
+
 ## Leave Ratings for Properties, Sellers, and Neighborhoods (Buyers)
-
-
-## Search Properties and Property Owners (Buyers)
-
+Buyers should be able to help other buyers make informed decisions and public ratings is a good way to keep sellers transparent and help the public find great sellers and be alert of shady business practices. Buyers can leave a 1-5 star rating for any of the three entities mentioned as well as provide discrete data. For property owner reviews, some of these data include: fairness, transparency, and reachability. For property listings, some data include: spacious, great view, and parking availability.
+* As a buyer, I want to be able to review a property listing to let others know what I saw during a tour of the place.
+* As a buyer, I want to be able to review a neighborhood to let others know what to expect when considering a property near the area.
+* As a buyer, I want to be able to leave a review for property owners so others can know what to expect when doing business with the seller.
+* As a buyer, I want to be able to see what others have said about certain property owners, properties, and neighborhoods.
 
 ## Scheduler a Tour (Buyers)
-
+After sellers list their availability for tours, buyers can see those days and hours and proceed to request a tour on one of the available dates and times. Timeslots that are not available will be marked as unavailable so scheduling conflict will not happen.
+* As a buyer, I want to be able to easily schedule an appointment to see the property.
+* As a buyer, I want to see what days and times the property owner is available for tours.
+* As a buyer, I want to be able to see which timeslots are already booked so I can avoid those and save time.
 
 ## Manage User Accounts (Administrators)
-
+Anyone can register accounts, but some accounts may be malicious. It is up to the administrators to make sure accounts on the platform are legitimate.
+* As an administrator, I want to be able to see technical information about users to catch suspicious accounts.
+* As an administrator, I want to be able to warn and ban users who act inappropriately on the platform or are not real users.
+* As an administrator, I want to be able to help users with account issues.
 
 ## User Authentication (Administrators)
-
+Anyone can register as a property owner, but to verify whether one is legitimate is tougher. Administrators can help ease this by authenticating each property owner account.
+* As an administrator, I want to be able to keep the platform as secure as possible by verifying legitimate property owners.
+* As an administrator, I want to be able to help ease buyer concern of scams by marking certain property owner accounts as being potentially fraudulent.
 
 ## Moderate Posts, Comments, and Reviews (Administrators)
+Site administators need to be available on the platform to monitor for bad behavior, suspicious users, and potential scams.
+* As an administrator, I want to have the ability to delete reviews that go against our guidelines or are fake.
+* As an administrator, I want to be able to manage a list of banned words that are inappropriate for use on the platform.
