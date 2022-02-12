@@ -30,10 +30,26 @@ Users can leave reviews for property owners and/or their property listings. Allo
 * As a property owner, I want to know whether most people I've done business with were satisfied, or if I need to adjust my operations.
 
 ## Account Registration and Management (Property Owners and Buyers)
+Buyers and property owners can register their accounts and browse for properties or list their properties. They can log in to our website with the accounts they created. They can also edit their profile and add extra security.
+* As a buyer, I want to be able to register my account by providing an email address, username and password.
+* As a buyer, I want to be able to edit and update my account profile.
+* As a buyer, I want to be able to log into my account using my username and password.
+* As a buyer, I want to be able to reset my password if I forget the password or want to change it.
 
+By posting the picture and description of a property, property owners will be able to list their properties on our website and advertise them to the users.
+* As a property owner, I want to be able to register my account by providing an email address, username and password.
+* As a property owner, I want to be able to update my account information.
+* As a property owner, I want to be able to login to my account using my credentials.
+* As a property owner, I want to be able to track and manage all my property listings in a single tab.
+* As a property owner, I want to be able to reset my password if I forget the password or want to change it.
 
 ## Message Other Users (Property Owners and Buyers)
+All users should be able to search other users and message them. This is done to encourage transparency, which is one of main focal points of our application.
+* As a buyer, I want to be able to message property owners for scheduling a meeting or ask some questions on a particular listing they made.
+* As a buyer, I want to be able to message other buyers.
 
+* As a property owner, I want to be able to chat with potential buyers/renters and schedule a meeting with them.
+* As a property owner, I want to be able to message other property owners.
 
 ## Search Properties and Property Owners (Property Owners and Buyers)
 
