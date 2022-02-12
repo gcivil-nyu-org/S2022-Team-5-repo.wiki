@@ -52,7 +52,14 @@ All users should be able to search other users and message them. This is done to
 * As a property owner, I want to be able to message other property owners.
 
 ## Search Properties and Property Owners (Property Owners and Buyers)
+A buyer will be able to search for property listings. They will be able to look for properties in a certain borough they are looking to live in and once the user selects a borough, the wireframe will show all the listings in that borough and the analytical data related to that borough will be displayed.
+* As a buyer, I want to be able to select a borough I want to live in and look for listings in that particular borough.
+* As a buyer, I want to be able to select a property listing I'm interested in, see more information about it, and schedule a tour with the property owner.
+* As a buyer, I want to be able to search for a property I toured and leave a review or comment on it.
 
+A property owner can also search for listings other property owners have made and compare their listings with them. This would allow property owners to make sure that they are not overvaluing their property and compare their listing with their competitors.
+* As a property owner, I want to be able to search for other listings and see how my listing compares to my competitors.
+* As a property owner, I want to be able to search for my listing and view the buyer reviews and comments.  
 
 ## Leave Ratings for Properties, Sellers, and Neighborhoods (Buyers)
 Buyers should be able to help other buyers make informed decisions and public ratings is a good way to keep sellers transparent and help the public find great sellers and be alert of shady business practices. Buyers can leave a 1-5 star rating for any of the three entities mentioned as well as provide discrete data. For property owner reviews, some of these data include: fairness, transparency, and reachability. For property listings, some data include: spacious, great view, and parking availability.
@@ -79,6 +86,6 @@ Anyone can register as a property owner, but to verify whether one is legitimate
 * As an administrator, I want to be able to help ease buyer concern of scams by marking certain property owner accounts as being potentially fraudulent.
 
 ## Moderate Posts, Comments, and Reviews (Administrators)
-Site administators need to be available on the platform to monitor for bad behavior, suspicious users, and potential scams.
+Site administrators need to be available on the platform to monitor for bad behavior, suspicious users, and potential scams.
 * As an administrator, I want to have the ability to delete reviews that go against our guidelines or are fake.
 * As an administrator, I want to be able to manage a list of banned words that are inappropriate for use on the platform.
