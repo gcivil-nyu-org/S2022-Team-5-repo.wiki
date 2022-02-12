@@ -8,7 +8,12 @@ Property owners will be able to list properties and add tags to reach a wider au
 Buyers are the primary focus of our project. Primarily, buyers will be able to search for property listings with optional filters. When a buyer finds a desired list of properties, the buyer can then view information about the property and its surrounding area; additionally, we provide buyers data on the reputation of those properties, the sellers, and the neighborhoods. Once a choice has been made, the buyer can proceed to contact the seller through our built-in messaging system and/or schedule a tour of the property. If buyers feel they got a bad deal, they can leave reviews for the property and/or seller along with messaging other buyers directly and warning them about their negative experiences.
 
 ## Administrators
+Administrators will verify and authenticate user accounts, ensuring that they are the true owners of their respective accounts. 
 
+Administrators will also moderate and maintain user reviews and comments to make sure they don't violate community guidelines and HouseMe's terms and conditions. Administrators will have the ability to mute associated accounts and remove reviews. The system will also have an automated system to detect certain keywords and flag inappropriate posts, alleviating the administrator from having to review all content manually. Administrators can also remove unverified property listings and ban the seller/house-owner with bad reputation or a history of making fake listings.
+
+## Database
+The database is the backbone of our application. It will handle the HouseMe bootstrapping, managing user and business accounts, allowing all users to search and access information, and provide the administrators with the ability to moderate the platform and track verified and unverified users and listings.
 
 ## Epics
 ## Create and Manage Property Listings (Property Owners)
