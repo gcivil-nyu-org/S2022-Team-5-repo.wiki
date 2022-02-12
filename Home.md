@@ -1,6 +1,5 @@
 # High Level Context Analysis Diagram
-TODO: diagram here
-
+![High-Level Context Diagram](https://user-images.githubusercontent.com/63010614/153690614-8097de5a-59a0-419b-b805-e3722c4a5f25.png)
 # User Personas
 ## Property Owners
 Property owners will be able to list properties and add tags to reach a wider audience. If property owners notice negative reviews about some property they sold or about themselves, then they can respond to those public reviews for clarification and perhaps improve their services. Knowing how expensive NYC is as well, we will also provide property owners with information about competitive listings in the area so that they can make more informed decisions on how to list their properties. Lastly, since one of our main goals is to make communication between buyers and sellers much easier, we allow property owners to also directly message any other user on the platform.
