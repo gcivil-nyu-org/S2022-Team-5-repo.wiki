@@ -47,7 +47,6 @@ By posting the picture and description of a property, property owners will be ab
 All users should be able to search other users and message them. This is done to encourage transparency, which is one of main focal points of our application.
 * As a buyer, I want to be able to message property owners for scheduling a meeting or ask some questions on a particular listing they made.
 * As a buyer, I want to be able to message other buyers.
-
 * As a property owner, I want to be able to chat with potential buyers/renters and schedule a meeting with them.
 * As a property owner, I want to be able to message other property owners.
 
