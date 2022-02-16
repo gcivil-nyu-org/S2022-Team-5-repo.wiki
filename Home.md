@@ -40,7 +40,7 @@ By posting the picture and description of a property, property owners will be ab
 * As a property owner, I want to be able to register my account by providing an email address, username and password.
 * As a property owner, I want to be able to update my account information.
 * As a property owner, I want to be able to login to my account using my credentials.
-* As a property owner, I want to be able to track and manage all my property listings in a single tab.
+* As a property owner, I want to be able to set my business information on my profile.
 * As a property owner, I want to be able to reset my password if I forget the password or want to change it.
 
 ## Message Other Users (Property Owners and Buyers)
