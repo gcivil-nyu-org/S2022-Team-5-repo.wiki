@@ -1,5 +1,5 @@
 # High Level Context Analysis Diagram
-![High-Level Context Diagram](https://user-images.githubusercontent.com/70861070/153706664-ffa689f6-3950-42a2-b558-0f3a71712761.png)
+<img src="https://user-images.githubusercontent.com/70861070/153706664-ffa689f6-3950-42a2-b558-0f3a71712761.png" alt="drawing" width="700"/>
 
 # User Personas
 ## Property Owners
@@ -87,4 +87,11 @@ Anyone can register as a property owner, but to verify whether one is legitimate
 ## Moderate Posts, Comments, and Reviews (Administrators)
 Site administrators need to be available on the platform to monitor for bad behavior, suspicious users, and potential scams.
 * As an administrator, I want to have the ability to delete reviews that go against our guidelines or are fake.
-* As an administrator, I want to be able to manage a list of banned words that are inappropriate for use on the platform..
+* As an administrator, I want to be able to manage a list of banned words that are inappropriate for use on the platform.
+
+# Activity Diagrams
+## Register New Account (Property Owners and Buyers)
+<img src="https://user-images.githubusercontent.com/70861070/154195724-5eabf50e-b69f-483c-a6d1-5923230c8c34.png" alt="drawing" width="1000"/>
+
+## Login Page (Property Owners and Buyers)
+<img src="https://user-images.githubusercontent.com/70861070/154193463-2ce25690-e375-4a97-8f16-bb702dba19bd.png" alt="drawing" width="1000"/>
