@@ -8,5 +8,5 @@
 ## Chat with Other Users
 ![UML  Chat with Other Users](https://user-images.githubusercontent.com/70861070/154823217-bbc01173-83d4-441c-b271-20dd09add971.png)
 
-## User- Rate and Review Properties
+## User- Rate and Review Properties, Property Owners, and Neighborhoods 
 ![User- Rate and Review properties](https://user-images.githubusercontent.com/63010614/154829781-b76441c0-9ea7-4d0f-9f95-24e1869a236b.png)
