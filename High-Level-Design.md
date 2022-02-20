@@ -10,3 +10,6 @@
 
 ## User- Rate and Review Properties, Property Owners, and Neighborhoods 
 ![User- Rate and Review properties](https://user-images.githubusercontent.com/63010614/154829781-b76441c0-9ea7-4d0f-9f95-24e1869a236b.png)
+
+## User- Update Profile Information
+![Buyers and Sellers - Profile management ](https://user-images.githubusercontent.com/63010614/154857012-5a2091cd-aea9-48d4-9eed-0f32ebca3e99.png)
