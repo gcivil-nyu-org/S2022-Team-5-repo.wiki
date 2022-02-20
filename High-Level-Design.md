@@ -13,3 +13,7 @@
 
 ## User- Update Profile Information
 ![Buyers and Sellers - Profile management ](https://user-images.githubusercontent.com/63010614/154857012-5a2091cd-aea9-48d4-9eed-0f32ebca3e99.png)
+
+## Administrator - Manage User Accounts
+![UML  Manage User Accounts](https://user-images.githubusercontent.com/70861070/154870208-8a39c9e7-d6e6-4cdf-bdf3-f6a4dbdad967.png)
+
