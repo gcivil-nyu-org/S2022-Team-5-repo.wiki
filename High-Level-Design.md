@@ -23,4 +23,7 @@
 ## Property Owners & Buyers - Search Properties and Leave Reviews
 ![Search properties and property managers ](https://user-images.githubusercontent.com/18493288/155037397-26702528-48bb-4cfa-9873-5daacde2d58f.png)
 
+## Buyers - Schedule a Tour
+![Scheduler a Tour](https://user-images.githubusercontent.com/18493288/155039090-74f91a91-fad8-4cf5-997c-828cf840da65.png)
+
 
