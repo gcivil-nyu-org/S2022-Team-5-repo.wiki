@@ -17,3 +17,7 @@
 ## Administrator - Manage User Accounts
 ![UML  Manage User Accounts](https://user-images.githubusercontent.com/70861070/154870208-8a39c9e7-d6e6-4cdf-bdf3-f6a4dbdad967.png)
 
+## Property owner/Property manager - Reply to User Reviews/Comments
+![Respond to user reviews](https://user-images.githubusercontent.com/63010614/154892179-2783b5fb-f909-48ca-ac7e-d5f6a8184760.png)
+
+
