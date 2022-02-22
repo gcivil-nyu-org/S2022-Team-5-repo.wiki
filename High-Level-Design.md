@@ -26,4 +26,8 @@
 ## Buyers - Schedule a Tour
 ![Scheduler a Tour](https://user-images.githubusercontent.com/18493288/155039090-74f91a91-fad8-4cf5-997c-828cf840da65.png)
 
+## Administrator - User Authentication 
+<img width="1053" alt="Screen Shot 2022-02-21 at 11 17 20 AM" src="https://user-images.githubusercontent.com/63010614/155182232-9465abdc-f13b-4621-954b-fc2a5bbf813c.png">
+
+
 
