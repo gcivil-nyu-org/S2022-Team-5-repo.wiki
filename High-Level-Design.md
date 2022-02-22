@@ -29,5 +29,8 @@
 ## Administrator - User Authentication 
 <img width="1053" alt="Screen Shot 2022-02-21 at 11 17 20 AM" src="https://user-images.githubusercontent.com/63010614/155182232-9465abdc-f13b-4621-954b-fc2a5bbf813c.png">
 
+## Property Owner/Manager - Create Listings
+![Create Listing](https://user-images.githubusercontent.com/63010614/155202975-0a722657-d409-4f05-8183-88b7604783bd.png)
 
-
+## Property Owner/Manager - Manage Listings
+![Manage Listings](https://user-images.githubusercontent.com/63010614/155202820-ca064c29-2b13-47e7-87a7-4d2b6afde4aa.png)
