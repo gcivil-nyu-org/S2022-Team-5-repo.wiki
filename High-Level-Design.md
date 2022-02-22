@@ -1,11 +1,11 @@
 # High-Level Design
-## Account Registration and Management
+## User - Account Registration and Management
 ![UML  Account Registration and Management](https://user-images.githubusercontent.com/70861070/154794006-41fbd824-b4a1-4690-a987-17c3c958c692.png)
 
-## Login and Password Reset
+## User - Login and Password Reset
 ![UML  Login and Password Reset](https://user-images.githubusercontent.com/70861070/154825659-bb0f1429-c84f-462d-8428-c944cea0cc30.png)
 
-## Chat with Other Users
+## User - Chat with Other Users
 ![UML  Chat with Other Users](https://user-images.githubusercontent.com/70861070/154823217-bbc01173-83d4-441c-b271-20dd09add971.png)
 
 ## User- Rate and Review Properties, Property Owners, and Neighborhoods 
