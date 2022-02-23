@@ -1,6 +1,6 @@
 # High-Level Design
 ## User - Account Registration and Management
-![UML  Account Registration and Management](https://user-images.githubusercontent.com/70861070/154794006-41fbd824-b4a1-4690-a987-17c3c958c692.png)
+![UML  Account Registration and Management](https://user-images.githubusercontent.com/70861070/155418128-cde816d3-665c-4a56-9fa5-b82fe20a798d.png)
 
 ## User - Login and Password Reset
 ![UML  Login and Password Reset](https://user-images.githubusercontent.com/70861070/154825659-bb0f1429-c84f-462d-8428-c944cea0cc30.png)
